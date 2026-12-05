@@ -9,7 +9,7 @@ repository = "https://github.com/yogithesymbian/yo_netwatch"
 homepage = "https://github.com/yogithesymbian/yo_netwatch"
 keywords = ["network", "connectivity", "egui", "desktop", "status"]
 categories = ["network-programming", "gui", "visualization", "rust-patterns"]
-readme = "README.md"
+readme = "readme.MD"
 
 [lib]
 name = "yo_netwatch"
