@@ -62,4 +62,4 @@ Issues and pull requests are welcome for improvements to the watcher, examples, 
 
 ## License
 
-The package metadata declares MIT, but this repository currently has no `LICENSE` file. Confirm the intended license and add its license text before relying on or redistributing the project under those terms.
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for the complete license text.
