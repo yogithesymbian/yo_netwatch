@@ -50,7 +50,11 @@ fn main() {
 }
 ```
 
-The first status is sent after the first check. The watcher uses a background thread and continues checking until its receiver is dropped.
+The first status is sent after the first check. The watcher runs on a background thread and checks again every five seconds. Dropping the receiver stops the thread when a later status change makes its send fail; if the status remains unchanged, the watcher may continue checking.
+
+## Requirements
+
+Rust 1.85 or newer is required for Cargo's Rust 2024 edition support. This is an edition tooling requirement; the project's minimum supported Rust version (MSRV) has not been tested.
 
 ## Contributing
 
