@@ -2,6 +2,8 @@
 
 A small Rust connectivity watcher with an eframe/egui desktop example. It checks whether a TCP connection to Google Public DNS (`8.8.8.8:53`) succeeds and sends a boolean only when the result changes.
 
+This project started as a Rust experiment inspired by Flutter’s `connectivity_plus`: how can a desktop app react when TCP connectivity changes?
+
 ![yo_netwatch desktop example](./image.png)
 
 ## What it does
